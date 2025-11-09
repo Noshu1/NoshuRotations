@@ -1,0 +1,17 @@
+{
+    "Lua.diagnostics.globals": [
+        "CastSpellByName",
+        "GetShapeshiftFormInfo",
+        "SpellFunctions",
+        "UnitMana",
+        "UnitExists",
+        "NoshuCore",
+        "IsUsableAction",
+        "GetComboPoints",
+        "GetSpellCooldown",
+        "GetShapeshiftFormCooldown",
+        "GetSpellId",
+        "GetSpellCooldownInfo",
+        "GetTime"
+    ]
+}

@@ -1,0 +1,12 @@
+## Interface: 11200
+## Title: NoshuRotations
+## Author: Noshu
+## Version: 1.0
+## Notes: NoshuRotations - Rotation Functions
+## Dependencies: NoshuCore
+
+--Druid
+Druid\Forms.lua
+
+--Main
+NoshuRotations.lua
