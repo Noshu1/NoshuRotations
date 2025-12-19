@@ -45,7 +45,7 @@ function Forms:BearRotation(maulCost, swipeCost)
         return
     end
 
-    if(rage > (maulCost * 2) + swipeCost) then
+    if(rage > (maulCost * 3) + swipeCost) then
         CastSpellByName("Swipe")
     end
 
