@@ -8,5 +8,8 @@
 --Druid
 Druid\Forms.lua
 
+--Paladin
+Paladin\Judgement.lua
+
 --Main
 NoshuRotations.lua

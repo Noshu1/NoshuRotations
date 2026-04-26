@@ -12,6 +12,12 @@
         "GetShapeshiftFormCooldown",
         "GetSpellId",
         "GetSpellCooldownInfo",
-        "GetTime"
+        "GetTime",
+        "UnitFunctions",
+        "Rinse",
+        "UnitClass",
+        "UnitCreatureType",
+        "UnitAffectingCombat",
+        "ItemFunctions"
     ]
 }
