@@ -11,5 +11,8 @@ Druid\Forms.lua
 --Paladin
 Paladin\Judgement.lua
 
+--Mage
+Mage\MageRotations.lua
+
 --Main
 NoshuRotations.lua

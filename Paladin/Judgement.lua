@@ -81,15 +81,15 @@ local function DynamicAura(playerGuid, targetGuid)
     end
 end
 
-local function SealAndJudge(playerGuid, targetGuid)
-    local sealActive = UnitFunctions.UnitHasAura(playerGuid, sealOfRighteousnessSpell)
+local function SealAndJudge(playerGuid, targetGuid, seal)
+    local sealActive = UnitFunctions.UnitHasAura(playerGuid, seal)
     local judgementOnCooldown = SpellFunctions.SpellOnCooldown(judgementSpell)
     local judgementInRange = SpellFunctions.SpellIsInRange(targetGuid, judgementSpell)
 
     if (sealActive and not judgementOnCooldown and judgementInRange) then
         CastSpellByName(judgementSpell)
     elseif (not sealActive) then
-        CastSpellByName(sealOfRighteousnessSpell)
+        CastSpellByName(seal)
     end
 end
 
@@ -113,13 +113,17 @@ local function NoggenFogger()
     end
 end
 
-function Judgement:JudgementRotation()
+function Judgement:JudgementRotation(seal)
+    if(seal == nil) then
+        seal = sealOfRighteousnessSpell
+    end
+
     local _, playerGuid = UnitExists("player")
     local _, targetGuid = UnitExists("target")
 
-    Exorcism()
-    SealAndJudge(playerGuid, targetGuid)
+    --Exorcism()
+    SealAndJudge(playerGuid, targetGuid, seal)
     Rinse()
     DynamicAura(playerGuid, targetGuid)
-    NoggenFogger(playerGuid)
+    NoggenFogger()
 end
